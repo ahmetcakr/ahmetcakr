@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 327" width="900" height="327" role="img" aria-label="Terminal: kubectl get pods in the ahmet-cakir namespace. payments-api, idempotency-keeper and side-project-archfail are running; coffee-daemon has restarted 1402 times; sleep-scheduler is in CrashLoopBackOff because there are too many ideas in the queue.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0a0f1e"/><stop offset="100%" stop-color="#121833"/></linearGradient>
+    <style>.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }</style>
+  </defs>
+  <rect width="900" height="327" rx="14" fill="url(#bg)"/>
+  <rect width="900" height="40" rx="14" fill="#0f1529"/><rect y="26" width="900" height="14" fill="#0f1529"/>
+  <circle cx="26" cy="20" r="6" fill="#f85149" opacity="0.8"/><circle cx="46" cy="20" r="6" fill="#d29922" opacity="0.8"/><circle cx="66" cy="20" r="6" fill="#2ea043" opacity="0.8"/>
+  <text x="450.0" y="24.5" text-anchor="middle" class="mono" font-size="12" fill="#6f7ea3">ahmet@prod: ~</text>
+  <line x1="0" y1="40" x2="900" y2="40" stroke="#1d2747"/>
+  <g class="mono" font-size="13" xml:space="preserve">
+    <clipPath id="c0"><rect x="28" y="58" height="21" width="0"><animate attributeName="width" values="16.0;16.0;24.0;32.0;40.0;48.0;56.0;64.0;72.0;80.0;87.9;95.9;103.9;111.9;119.9;127.9;135.9;143.9;151.9;159.9;167.9;175.9;183.9;191.9;199.9;207.9;215.9;223.9;231.9;239.8;247.8;255.8;263.8" calcMode="discrete" begin="0.60s" dur="1.761s" fill="freeze"/></rect></clipPath>
+    <text x="28" y="74" clip-path="url(#c0)"><tspan x="28.0" fill="#7ee2a0">$</tspan><tspan x="44.0" fill="#e8eeff">kubectl get pods -n ahmet-cakir</tspan></text>
+    <text x="28" y="95" opacity="0"><tspan x="28.0" fill="#6f7ea3">NAME</tspan><tspan x="267.9" fill="#6f7ea3">READY</tspan><tspan x="331.8" fill="#6f7ea3">STATUS</tspan><tspan x="483.7" fill="#6f7ea3">RESTARTS</tspan><set attributeName="opacity" to="1" begin="2.86s" fill="freeze"/></text>
+    <text x="28" y="116" opacity="0"><tspan x="28.0" fill="#e8eeff">payments-api-7f3a9</tspan><tspan x="267.9" fill="#e8eeff">1/1</tspan><tspan x="331.8" fill="#7ee2a0">Running</tspan><tspan x="483.7" fill="#e8eeff">0</tspan><set attributeName="opacity" to="1" begin="3.11s" fill="freeze"/></text>
+    <text x="28" y="137" opacity="0"><tspan x="28.0" fill="#e8eeff">idempotency-keeper-2c81</tspan><tspan x="267.9" fill="#e8eeff">1/1</tspan><tspan x="331.8" fill="#7ee2a0">Running</tspan><tspan x="483.7" fill="#e8eeff">0</tspan><set attributeName="opacity" to="1" begin="3.23s" fill="freeze"/></text>
+    <text x="28" y="158" opacity="0"><tspan x="28.0" fill="#e8eeff">side-project-archfail</tspan><tspan x="267.9" fill="#e8eeff">1/1</tspan><tspan x="331.8" fill="#7ee2a0">Running</tspan><tspan x="483.7" fill="#e8eeff">0</tspan><set attributeName="opacity" to="1" begin="3.35s" fill="freeze"/></text>
+    <text x="28" y="179" opacity="0"><tspan x="28.0" fill="#e8eeff">coffee-daemon-9d0e</tspan><tspan x="267.9" fill="#e8eeff">1/1</tspan><tspan x="331.8" fill="#7ee2a0">Running</tspan><tspan x="483.7" fill="#f0c35a">1402</tspan><set attributeName="opacity" to="1" begin="3.47s" fill="freeze"/></text>
+    <text x="28" y="200" opacity="0"><tspan x="28.0" fill="#e8eeff">sleep-scheduler-0001</tspan><tspan x="267.9" fill="#ff8f87">0/1</tspan><tspan x="331.8" fill="#ff8f87">CrashLoopBackOff</tspan><tspan x="483.7" fill="#ff8f87">∞</tspan><set attributeName="opacity" to="1" begin="3.59s" fill="freeze"/></text>
+    <clipPath id="c7"><rect x="28" y="205" height="21" width="0"><animate attributeName="width" values="16.0;16.0;24.0;32.0;40.0;48.0;56.0;64.0;72.0;80.0;87.9;95.9;103.9;111.9;119.9;127.9;135.9;143.9;151.9;159.9;167.9;175.9;183.9;191.9;199.9;207.9;215.9;223.9;231.9;239.8;247.8;255.8;263.8;271.8;279.8" calcMode="discrete" begin="4.31s" dur="1.871s" fill="freeze"/></rect></clipPath>
+    <text x="28" y="221" clip-path="url(#c7)"><tspan x="28.0" fill="#7ee2a0">$</tspan><tspan x="44.0" fill="#e8eeff">kubectl logs sleep-scheduler-0001</tspan></text>
+    <text x="28" y="242" opacity="0"><tspan x="28.0" fill="#ff8f87">error:</tspan><tspan x="84.0" fill="#e8eeff">too many ideas in queue, backoff limit exceeded</tspan><set attributeName="opacity" to="1" begin="6.68s" fill="freeze"/></text>
+    <text x="28" y="263" opacity="0"><tspan x="28.0" fill="#9DBBFF">hint:</tspan><tspan x="84.0" fill="#6f7ea3">this is fine. ship it on monday.</tspan><set attributeName="opacity" to="1" begin="6.80s" fill="freeze"/></text>
+    <clipPath id="c10"><rect x="28" y="268" height="21" width="0"><animate attributeName="width" values="16.0;16.0" calcMode="discrete" begin="7.52s" dur="0.056s" fill="freeze"/></rect></clipPath>
+    <text x="28" y="284" clip-path="url(#c10)"><tspan x="28.0" fill="#7ee2a0">$</tspan></text>
+  </g>
+  <rect x="45.0" y="272" width="8.0" height="15" fill="#7ee2a0" opacity="0"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" begin="7.52s" repeatCount="indefinite"/></rect>
+</svg>
